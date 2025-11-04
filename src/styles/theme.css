@@ -1,0 +1,49 @@
+/* 🌍 Climate Trends Theme Styles */
+
+:root {
+  --color-primary: #2563eb; /* Blue */
+  --color-secondary: #16a34a; /* Green */
+  --color-dark: #111827;
+  --color-light: #f3f4f6;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  margin: 0;
+  padding: 0;
+}
+
+/* Utility Classes */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: var(--color-secondary);
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  h1, h2, h3 {
+    text-align: center;
+  }
+
+  .container {
+    width: 95%;
+  }
+}
